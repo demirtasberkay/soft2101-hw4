@@ -1,8 +1,0 @@
-Question 2(a)
-
-The following git config commands were used:
-
-git config --global user.name "Berkay Demirtas"
-git config --global user.email "berkay@example.com"
-git config --global core.editor "nano"
-
