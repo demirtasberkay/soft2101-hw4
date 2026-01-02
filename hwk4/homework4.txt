@@ -35,3 +35,8 @@ STEP d:
 *.iml
 .DS_Store
 Thumbs.db
+
+STEP e:
+git branch feature-1
+git checkout feature-1
+mkdir hmk1
