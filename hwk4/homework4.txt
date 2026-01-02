@@ -45,3 +45,23 @@ STEP f:
 On the feature-1 branch, a Java program named RangePrinter.java was written under the hmk1 directory.
 The program takes two numbers as input from the console and prints all numbers between them, excluding the input values.
 
+STEP g:
+Commits on feature-1 branch:
+08b29a5 add STEP f answer
+d787373 satisfying requirement one
+2bda708 add STEP e answer
+dd2942a add STEP d answer
+96999d0 setting up gitignore
+5479fa6 update homework4 steps a b c
+d7ff5ca add README description
+08213b5 rename homework file to homework4.txt
+3f7a005 configured git user information
+579d85d initial homework structure
+
+Files in hmk1 directory on feature-1 branch:
+RangePrinter.java
+
+Files in hmk1 directory on main branch:
+RangePrinter.java
+
+
