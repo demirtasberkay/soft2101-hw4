@@ -87,3 +87,17 @@ The feature-2 branch was merged into the main branch. Any merge conflicts were r
 STEP m:
 The feature-3 branch was merged into the main branch. Any merge conflicts were resolved and the main branch now includes the changes from feature-3.
 
+Differences between main and the other branches were examined using the git diff command.
+
+Before merging:
+- The feature-1 branch contained the initial implementation of the RangePrinter.java program.
+- The feature-2 branch modified the program to print only odd numbers within the given range.
+- The feature-3 branch introduced additional changes to the same Java file, which caused merge conflicts.
+
+After merging all branches into main:
+- The main branch includes the final version of RangePrinter.java that prints only odd numbers between the given range.
+- There are no differences between main and feature-1, feature-2, or feature-3 branches, as all changes have been successfully merged.
+
+Running `git diff main feature-1`, `git diff main feature-2`, and `git diff main feature-3` shows no output, indicating that the branches are synchronized.
+
+
