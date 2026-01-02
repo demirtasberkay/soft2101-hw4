@@ -25,3 +25,13 @@ README.md
 STEP c:
 [Department of Software Engineering – Işık University](https://www.isikun.edu.tr/akademik/muhendislik-fakultesi/bolumler-ve-programlar/bilgisayar-muhendisligi/programlar/lisans-programi/yazilim-muhendisligi)
 
+STEP d:
+*.class
+*.jar
+*.war
+*.ear
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
