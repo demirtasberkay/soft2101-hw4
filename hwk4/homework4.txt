@@ -7,6 +7,7 @@ git config --global user.name "Berkay Demirtas"
 git config --global user.email "berkay@example.com"
 git config --global core.editor "nano"
 
+
 STEP b:
 git clone https://github.com/demirtasberkay/soft2101-hw4.git
 
@@ -20,8 +21,10 @@ ls -a soft2101-hw4
 hwk4
 README.md
 
+
 STEP c:
 [Department of Software Engineering – Işık University](https://www.isikun.edu.tr/akademik/muhendislik-fakultesi/bolumler-ve-programlar/bilgisayar-muhendisligi/programlar/lisans-programi/yazilim-muhendisligi)
+
 
 STEP d:
 *.class
@@ -34,14 +37,17 @@ STEP d:
 .DS_Store
 Thumbs.db
 
+
 STEP e:
 git branch feature-1
 git checkout feature-1
 mkdir hmk1
 
+
 STEP f:
 On the feature-1 branch, a Java program named RangePrinter.java was written under the hmk1 directory.
 The program takes two numbers as input from the console and prints all numbers between them, excluding the input values.
+
 
 STEP g:
 Commits on feature-1 branch:
@@ -60,13 +66,20 @@ Files in hmk1 directory on feature-1 branch:
 RangePrinter.java
 
 Files in hmk1 directory on main branch:
-RangePrinter.java
+No files are present.
+
 
 STEP h:
 git branch feature-2
 
+
 STEP i:
 git branch feature-3
 
+
 STEP j:
 On the feature-2 branch, the existing method was modified so that the program prints only the odd numbers within the given range.
+
+
+STEP l:
+The feature-2 branch was merged into the main branch. Any merge conflicts were resolved so that the main branch reflects the changes implemented in feature-2.
