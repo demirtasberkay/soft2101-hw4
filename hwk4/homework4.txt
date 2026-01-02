@@ -83,3 +83,7 @@ On the feature-2 branch, the existing method was modified so that the program pr
 
 STEP l:
 The feature-2 branch was merged into the main branch. Any merge conflicts were resolved so that the main branch reflects the changes implemented in feature-2.
+
+STEP m:
+The feature-3 branch was merged into the main branch. Any merge conflicts were resolved and the main branch now includes the changes from feature-3.
+
