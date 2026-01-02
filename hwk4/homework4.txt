@@ -40,3 +40,8 @@ STEP e:
 git branch feature-1
 git checkout feature-1
 mkdir hmk1
+
+STEP f:
+On the feature-1 branch, a Java program named RangePrinter.java was written under the hmk1 directory.
+The program takes two numbers as input from the console and prints all numbers between them, excluding the input values.
+
