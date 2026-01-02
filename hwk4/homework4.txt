@@ -1,8 +1,27 @@
-Question 2(a)
+Question 2
+
+STEP a:
 
 The following git config commands were used:
 
 git config --global user.name "Berkay Demirtas"
 git config --global user.email "berkay@example.com"
 git config --global core.editor "nano"
+
+STEP b:
+git clone https://github.com/demirtasberkay/soft2101-hw4.git
+
+ls
+soft2101-hw4
+
+ls -a soft2101-hw4
+.
+..
+.git
+hwk4
+README.md
+
+
+STEP c:
+[Department of Software Engineering – Işık University](https://www.isikun.edu.tr/akademik/muhendislik-fakultesi/bolumler-ve-programlar/bilgisayar-muhendisligi/programlar/lisans-programi/yazilim-muhendisligi)
 
